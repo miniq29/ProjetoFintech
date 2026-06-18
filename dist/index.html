@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <!-- ==================== CONFIGURAÇÕES DA PÁGINA ==================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech</title>
+
+
+    <link rel="icon" type="image/png" href="./images/faviconEvolu.png">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body class="bg-gradient-to-br from-slate-50 via-violet-50 to-green-50 text-slate-950 font-sans">
+
+  <!-- ==================== CONTAINER PRINCIPAL ==================== -->
+  <div class="min-h-screen lg:grid lg:grid-cols-[280px_1fr]">
+
+    <!-- ==================== MENU LATERAL ==================== -->
+    <aside class="bg-white/70 backdrop-blur-xl border-r border-violet-100">
+
+      <!-- LOGO -->
+      <div class="h-20 flex items-center px-8 border-b border-violet-100">
+        <h1 class="text-4xl font-bold text-green-300">
+          evo<span class="font-medium text-violet-300">lu</span>
+        </h1>
+      </div>
+
+      <!-- NAVEGAÇÃO -->
+      <nav class="flex lg:flex-col gap-2 p-4 overflow-x-auto">
+        <a class="flex items-center gap-3 px-4 py-3 rounded-full text-slate-500 whitespace-nowrap" href="#">
+          <i class="bi bi-grid-1x2-fill"></i>
+           dashboard
+        </a>
+        <a class="flex items-center gap-3 px-4 py-3 rounded-full text-slate-500 whitespace-nowrap" href="#">
+         <i class="bi bi-wallet2"></i>
+           gastos
+      </a>
+        <a class="flex items-center gap-3 px-4 py-3 rounded-full text-slate-500 hover:bg-white/70 hover:text-violet-400 transition whitespace-nowrap" href="#">
+          <i class="bi bi-calendar-check"></i> 
+            planejamento</a>
+        <a class="flex items-center gap-3 px-4 py-3 rounded-full bg-gradient-to-r from-violet-100 to-green-100 text-slate-800 font-bold shadow-sm whitespace-nowrap" href="#">
+          <i class="bi bi-bullseye"></i>
+            metas</a>
+        <a class="flex items-center gap-3 px-4 py-3 rounded-full text-slate-500 hover:bg-white/70 hover:text-violet-400 transition whitespace-nowrap" href="#">
+          <i class="bi bi-person-circle"></i>
+            perfil</a>
+      </nav>
+
+    </aside>
+
+    <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
+    <main>
+
+      <!-- ==================== CABEÇALHO SUPERIOR ==================== -->
+      <header class="hidden md:flex h-20 items-center justify-between px-7 bg-white/60 backdrop-blur-xl border-b border-violet-100">
+
+        <!-- CAMPO DE BUSCA -->
+        <div class="w-full max-w-xl flex items-center gap-3 px-4 py-3 rounded-full border border-violet-100 bg-white/70 shadow-sm">
+          <i class="bi bi-search text-slate-400"></i>
+          <input class="w-full bg-transparent outline-none" type="text" placeholder="buscar..." />
+        </div>
+
+        <!-- NOTIFICAÇÃO E AVATAR -->
+        <div class="flex items-center gap-5">
+          <button class="relative text-xl text-slate-600">
+            <i class="bi bi-bell"></i>
+            <span class="absolute top-0 right-0 w-2 h-2 bg-violet-300 rounded-full"></span>
+          </button>
+
+          <div class="w-11 h-11 rounded-full bg-gradient-to-br from-green-300 to-violet-300 text-white font-bold grid place-items-center shadow-md shadow-violet-100">
+            U
+          </div>
+        </div>
+
+      </header>
+
+      <!-- ==================== ÁREA DE METAS ==================== -->
+      <section class="p-4 md:p-7">
+
+        <!-- TÍTULO E BOTÃO -->
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-7">
+          <div>
+            <p class="text-xs uppercase tracking-widest font-bold text-violet-300">planejamento financeiro</p>
+            <h2 class="text-4xl font-extrabold">metas</h2>
+            <p class="text-slate-500 mt-2">acompanhe o progresso dos seus objetivos</p>
+          </div>
+
+          <button class="w-full md:w-auto px-6 py-3 rounded-full bg-gradient-to-r from-violet-300 to-green-300 text-white font-bold shadow-md shadow-violet-100 hover:scale-[1.02] transition">
+            + nova meta
+          </button>
+        </div>
+
+        <!-- ==================== GRID PRINCIPAL ==================== -->
+        <div class="grid lg:grid-cols-[1fr_420px] gap-5">
+
+          <!-- ==================== LISTA DE METAS ==================== -->
+          <section class="space-y-5">
+
+            <!-- CARD 1 -->
+            <article class="relative overflow-hidden bg-white/70 backdrop-blur-xl rounded-3xl border border-violet-100 shadow-sm p-5 md:p-7">
+              <div class="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-violet-300 to-green-300"></div>
+
+              <div class="grid md:grid-cols-[56px_1fr_auto] gap-4">
+                <div class="w-14 h-14 rounded-full bg-violet-100 text-violet-400 grid place-items-center text-2xl shadow-sm"><i class="bi bi-airplane-fill"></i></div>
+
+                <div>
+                  <h3 class="text-xl font-extrabold">viagem europa</h3>
+                  <p class="text-slate-500">férias de verão em julho</p>
+                  <p class="text-sm text-slate-500 mt-3"> 30 de junho. de 2026 • 70 dias restantes</p>
+                </div>
+
+                <div class="md:text-right">
+                  <p class="text-sm text-slate-500">progresso</p>
+                  <strong class="text-3xl">56%</strong>
+                </div>
+              </div>
+
+              <div class="h-4 bg-slate-100 rounded-full mt-6 overflow-hidden">
+                <div class="h-full w-[56%] bg-gradient-to-r from-violet-300 to-green-300 rounded-full"></div>
+              </div>
+
+              <div class="flex justify-between text-sm text-slate-500 mt-3">
+                <span>R$ 4500.00</span>
+                <span>R$ 8000.00</span>
+              </div>
+
+              <div class="grid md:grid-cols-3 gap-4 border-t border-violet-100 mt-5 pt-5">
+                <div class="bg-gradient-to-br from-white to-violet-50 rounded-3xl p-4 border border-violet-100">
+                  <p class="text-sm text-slate-500">falta alcançar</p>
+                  <strong>R$ 3500.00</strong>
+                </div>
+
+                <div class="bg-gradient-to-br from-white to-green-50 rounded-3xl p-4 border border-green-100">
+                  <p class="text-sm text-slate-500">poupar por mês</p>
+                  <strong>R$ 1615.38</strong>
+                </div>
+
+                <div class="bg-gradient-to-br from-white to-violet-50 rounded-3xl p-4 border border-violet-100">
+                  <p class="text-sm text-slate-500">conclusão prevista</p>
+                  <strong>30 de jun. de 2026</strong>
+                </div>
+              </div>
+
+              <div class="grid md:grid-cols-[1fr_110px] gap-3 mt-5">
+                <button class="py-3 rounded-full bg-gradient-to-r from-violet-300 to-green-300 text-white font-bold shadow-md shadow-violet-100 hover:scale-[1.01] transition">
+                  adicionar valor
+                </button>
+                <button class="py-3 rounded-full bg-white/80 border border-violet-100 text-slate-500 font-bold hover:bg-violet-50 transition">
+                  editar
+                </button>
+              </div>
+            </article>
+
+            <!-- CARD 2 -->
+            <article class="relative overflow-hidden bg-white/70 backdrop-blur-xl rounded-3xl border border-green-100 shadow-sm p-5 md:p-7">
+              <div class="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-green-300 to-violet-300"></div>
+
+              <div class="grid md:grid-cols-[56px_1fr_auto] gap-4">
+                <div class="w-14 h-14 rounded-full bg-green-100 text-green-400 grid place-items-center text-2xl shadow-sm"><i class="bi bi-shield-check"></i></div>
+
+                <div>
+                  <h3 class="text-xl font-extrabold">fundo emergência</h3>
+                  <p class="text-slate-500">6 meses de despesas</p>
+                  <p class="text-sm text-slate-500 mt-3">30 de dez. de 2026 • 240 dias restantes</p>
+                </div>
+
+                <div class="md:text-right">
+                  <p class="text-sm text-slate-500">progresso</p>
+                  <strong class="text-3xl">65%</strong>
+                </div>
+              </div>
+
+              <div class="h-4 bg-slate-100 rounded-full mt-6 overflow-hidden">
+                <div class="h-full w-[60%] bg-gradient-to-r from-green-300 to-violet-300 rounded-full"></div>
+              </div>
+
+              <div class="flex justify-between text-sm text-slate-500 mt-3">
+                <span>R$ 6000.00</span>
+                <span>R$ 10000.00</span>
+              </div>
+
+              <div class="grid md:grid-cols-3 gap-4 border-t border-green-100 mt-5 pt-5">
+                <div class="bg-gradient-to-br from-white to-green-50 rounded-3xl p-4 border border-green-100">
+                  <p class="text-sm text-slate-500">falta alcançar</p>
+                  <strong>R$ 4000.00</strong>
+                </div>
+
+                <div class="bg-gradient-to-br from-white to-violet-50 rounded-3xl p-4 border border-violet-100">
+                  <p class="text-sm text-slate-500">poupar por mês</p>
+                  <strong>R$ 483.87</strong>
+                </div>
+
+                <div class="bg-gradient-to-br from-white to-green-50 rounded-3xl p-4 border border-green-100">
+                  <p class="text-sm text-slate-500">conclusão prevista</p>
+                  <strong>30 de dez. de 2026</strong>
+                </div>
+              </div>
+            </article>
+
+          </section>
+
+          <!-- ==================== RESUMO GERAL ==================== -->
+          <aside class="bg-white/70 backdrop-blur-xl rounded-3xl border border-violet-100 shadow-sm p-5 md:p-7">
+            <h3 class="font-extrabold text-lg mb-5">resumo geral</h3>
+
+            <div class="rounded-3xl p-6 text-white bg-gradient-to-br from-green-300 to-violet-300 shadow-md shadow-violet-100">
+              <p class="font-bold">↗ total economizado</p>
+              <strong class="block text-4xl mt-4">R$ 13300.00</strong>
+              <p class="mt-3">de R$ 30000.00</p>
+            </div>
+
+            <div class="mt-7">
+              <h4 class="font-bold mb-4">metas por status</h4>
+
+              <ul class="space-y-4">
+                <li class="flex items-center justify-between gap-3">
+                  <span><b class="inline-block w-3 h-3 rounded-full bg-violet-300 mr-2"></b>viagem europa</span>
+                  <strong class="text-sm px-3 py-1 rounded-full bg-violet-50 text-violet-300">no caminho</strong>
+                </li>
+
+                <li class="flex items-center justify-between gap-3">
+                  <span><b class="inline-block w-3 h-3 rounded-full bg-green-300 mr-2"></b>fundo emergência</span>
+                  <strong class="text-sm px-3 py-1 rounded-full bg-violet-50 text-violet-300">no caminho</strong>
+                </li>
+
+                <li class="flex items-center justify-between gap-3">
+                  <span><b class="inline-block w-3 h-3 rounded-full bg-pink-300 mr-2"></b>novo notebook</span>
+                  <strong class="text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-500">iniciando</strong>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-violet-100">
+              <h4 class="font-bold mb-4">dicas para alcançar metas</h4>
+
+              <ul class="space-y-3 text-slate-500">
+                <li>• automatize transferências mensais</li>
+                <li>• revise e ajuste prazos conforme necessário</li>
+                <li>• celebre pequenas conquistas no caminho</li>
+              </ul>
+            </div>
+
+            <!-- INSIGHT EXTRA -->
+            <div class="mt-7 rounded-3xl bg-gradient-to-r from-violet-50 to-green-50 p-5 border border-violet-100">
+              <p class="text-xs uppercase tracking-widest font-bold text-violet-300">insight</p>
+              <p class="mt-2 text-slate-600">
+                Se você economizar R$ 120 a mais por mês, pode alcançar sua meta principal alguns dias antes.
+              </p>
+            </div>
+
+          </aside>
+
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>
+
